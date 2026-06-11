@@ -1,4 +1,4 @@
-# Currency Tracker App
+# Currency Converter App --- Cureensee
 
 A smart and modern currency tracking app that provides **live exchange rates**, **real-time currency updates**, **global news alerts**, and **currency history** in one simple platform.  
 Built to help users stay informed about currency movements from **all countries** with fast, accurate, and reliable data.
